@@ -1,57 +1,62 @@
-# OMA Web Showcase
+# معرض OMA للمشاريع الرقمية
 
-**Eight worlds. One craft.** A free collection of eight independent, multi-page website concepts by OMA.
+**ثماني تجارب رقمية بهويات مستقلة، وتجربة استخدام عربية بالكامل.**
 
-## The collection
+هذا المستودع يضم مجموعة من المشاريع الأمامية المصممة لتكون نقاط انطلاق عملية قابلة للفحص والتخصيص والتطوير.
 
-| Project | Route | Language | Identity |
-|---|---|---|---|
-| ATELIER | /projects/ecommerce/ | English | Editorial luxury commerce |
-| NORTHSTAR | /projects/saas-dashboard/ | English | SaaS analytics workspace |
-| FORME ESTATES | /projects/real-estate/ | Arabic · RTL | Architectural real estate |
-| OFFSCRIPT® | /projects/creative-agency/ | English | Independent creative studio |
-| SŌL & SALT | /projects/restaurant/ | Arabic · RTL | Restaurant and hospitality |
-| MONO | /projects/fintech/ | English | Personal finance concept |
-| WELLSPRING | /projects/healthcare/ | Arabic · RTL | Healthcare and wellbeing |
-| ELSEWHERE | /projects/travel/ | English | Slow travel editorial |
+## المشاريع
 
-## Page structure
+| المشروع | المسار | المجال |
+|---|---|---|
+| ATELIER | `/projects/ecommerce/` | متجر إلكتروني |
+| NORTHSTAR | `/projects/saas-dashboard/` | لوحة إدارة وتحليلات |
+| FORME ESTATES | `/projects/real-estate/` | منصة عقارية |
+| OFFSCRIPT® | `/projects/creative-agency/` | وكالة إبداعية |
+| SŌL & SALT | `/projects/restaurant/` | مطعم وضيافة |
+| MONO | `/projects/fintech/` | إدارة مالية شخصية |
+| WELLSPRING | `/projects/healthcare/` | خدمات رعاية صحية |
+| ELSEWHERE | `/projects/travel/` | سفر واكتشاف وجهات |
 
-Every project includes four connected pages:
-- `index.html` — homepage / primary experience
-- `about.html` — brand story and point of view
-- `services.html` — products, services, or capabilities
-- `contact.html` — contact form interface
+## اللغة والتجاوب
 
-That is **32 designed pages across eight distinct identities**. The Arabic projects use RTL document direction and Arabic typography.
+- جميع صفحات المواقع باللغة العربية مع اتجاه RTL.
+- تخطيطات متجاوبة للهواتف والأجهزة اللوحية والحواسيب.
+- لكل مشروع لوحة ألوان وطابع بصري يناسب مجاله.
+- الصفحات الداخلية مبنية على محتوى خاص بكل مشروع، مع تنقل عربي واضح.
 
-## Stack
+## تجربة المتجر ATELIER
 
-Semantic HTML5, custom CSS per project, vanilla JavaScript, Tailwind CSS v4 compiled at build time, and Vercel static hosting.
+يتضمن المتجر:
+- صفحة رئيسية تعرض الفئات والمنتجات المميزة.
+- تصفح جميع المنتجات والبحث والتصفية حسب الفئة.
+- صفحة مستقلة لتفاصيل كل منتج.
+- إضافة المنتجات إلى السلة وتعديل الكميات وحذفها.
+- المفضلة والإعجاب بالمنتجات.
+- تقييم المنتج وحفظ المراجعة محلياً.
+- سلة التسوق وصفحة إتمام الطلب التجريبي.
 
-## Local development
+تُحفظ السلة والمفضلة والتقييمات والطلبات التجريبية باستخدام `localStorage` في متصفح المستخدم فقط.
 
-1. Install dependencies: `npm install`
-2. Build Tailwind: `npm run build`
-3. Serve the repository root using a local HTTP server.
+## حدود التشغيل
 
-Do not open pages directly through `file://`; use a local server so root-relative assets and navigation resolve correctly.
+المستودع واجهات أمامية تجريبية ولا يحتوي على Backend:
+- لا توجد بوابة دفع أو عملية مالية حقيقية.
+- لا يتم إرسال نماذج التواصل أو طلبات الحجز إلى خادم.
+- بيانات المشاريع والأرقام المعروضة توضيحية.
+- لا تدخل معلومات طبية أو شخصية حساسة في النماذج التجريبية.
 
-## Interactions and scope
+يمكن ربط الواجهات لاحقاً بقاعدة بيانات وواجهات API وخدمات الدفع والحجز ونظام إدارة محتوى.
 
-This repository is intentionally a **front-end UI showcase**, not a production business platform:
-- Contact forms display a local demo confirmation. They do not send or store submissions.
-- Product, booking, waitlist, and inquiry flows are visual demonstrations.
-- NORTHSTAR includes a client-side CSV export using illustrative sample metrics.
-- Each project offers a downloadable front-end template ZIP.
-- MONO is not a bank or financial service. WELLSPRING is not a medical service; never submit real health information.
+## التقنية
 
-## Assets and licensing
+HTML5 وCSS وJavaScript وTailwind CSS v4، مع استضافة Vercel.
 
-Photography is loaded from Unsplash and requires an internet connection. Review each image's license and source terms before commercial reuse. Google Fonts are loaded remotely.
+## التشغيل المحلي
 
-## Deployment
+1. تثبيت الاعتماديات: `npm install`
+2. بناء Tailwind: `npm run build`
+3. تشغيل خادم محلي من جذر المشروع.
 
-Import this repository into Vercel. The included `vercel.json` builds Tailwind CSS and serves the repository root. Production branch: `main`.
+لا تفتح الصفحات عبر `file://` حتى تعمل المسارات والأصول بشكل صحيح.
 
-Designed and built by **OMA**.
+**تصميم وتطوير OMA — Omar Ahmad**
