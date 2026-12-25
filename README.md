@@ -8,14 +8,14 @@
 
 | المشروع | المسار | المجال |
 |---|---|---|
-| ATELIER | `/projects/ecommerce/` | متجر إلكتروني |
-| NORTHSTAR | `/projects/saas-dashboard/` | لوحة إدارة وتحليلات |
-| FORME ESTATES | `/projects/real-estate/` | منصة عقارية |
-| OFFSCRIPT® | `/projects/creative-agency/` | وكالة إبداعية |
-| SŌL & SALT | `/projects/restaurant/` | مطعم وضيافة |
-| MONO | `/projects/fintech/` | إدارة مالية شخصية |
-| WELLSPRING | `/projects/healthcare/` | خدمات رعاية صحية |
-| ELSEWHERE | `/projects/travel/` | سفر واكتشاف وجهات |
+| أَثَث | `/projects/ecommerce/` | متجر إلكتروني |
+| مِحور | `/projects/saas-dashboard/` | لوحة إدارة وتحليلات |
+| دَار | `/projects/real-estate/` | منصة عقارية |
+| خارج السطر | `/projects/creative-agency/` | وكالة إبداعية |
+| زاد | `/projects/restaurant/` | مطعم وضيافة |
+| مِيزان | `/projects/fintech/` | إدارة مالية شخصية |
+| عافية | `/projects/healthcare/` | خدمات رعاية صحية |
+| رِحال | `/projects/travel/` | سفر واكتشاف وجهات |
 
 ## اللغة والتجاوب
 
@@ -24,7 +24,7 @@
 - لكل مشروع لوحة ألوان وطابع بصري يناسب مجاله.
 - الصفحات الداخلية مبنية على محتوى خاص بكل مشروع، مع تنقل عربي واضح.
 
-## تجربة المتجر ATELIER
+## تجربة المتجر أَثَث
 
 يتضمن المتجر:
 - صفحة رئيسية تعرض الفئات والمنتجات المميزة.
